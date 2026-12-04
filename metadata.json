@@ -1,0 +1,6 @@
+{
+  "name": "Folio — Spatial Two-Page Notebook for iPhone Duo",
+  "description": "A tactile two-page spatial notebook and digital Moleskine built for iPhone Duo, featuring live iOS 27.1 hinge-posture Web Components and complete native SwiftUI source code.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
