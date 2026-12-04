@@ -1,4 +1,7 @@
 import type { NotebookSpread, PocketSlip } from '../types/folio';
+import ceramicCupImg from '../assets/images/moodboard_ceramic_cup_1796415373792.jpg';
+import kyotoMossImg from '../assets/images/moodboard_kyoto_moss_1796415374220.jpg';
+import brutalistStairsImg from '../assets/images/moodboard_brutalist_stairs_1796415373666.jpg';
 
 export const INITIAL_SPREADS: NotebookSpread[] = [
   {
@@ -30,19 +33,19 @@ export const INITIAL_SPREADS: NotebookSpread[] = [
     moodboardPins: [
       {
         id: 'm-1',
-        imageUrl: '/src/assets/images/moodboard_ceramic_cup_1796415373792.jpg',
+        imageUrl: ceramicCupImg,
         caption: 'Stoneware glaze & warm travertine texture study',
         location: 'Studio Desk',
       },
       {
         id: 'm-2',
-        imageUrl: '/src/assets/images/moodboard_kyoto_moss_1796415374220.jpg',
+        imageUrl: kyotoMossImg,
         caption: 'Cedar veranda morning shadow angle',
         location: 'Kyoto',
       },
       {
         id: 'm-3',
-        imageUrl: '/src/assets/images/moodboard_brutalist_stairs_1796415373666.jpg',
+        imageUrl: brutalistStairsImg,
         caption: 'Spiral concrete geometry — contrast reference',
         location: 'Zurich',
       },
@@ -80,19 +83,19 @@ export const INITIAL_SPREADS: NotebookSpread[] = [
     moodboardPins: [
       {
         id: 'm-21',
-        imageUrl: '/src/assets/images/moodboard_kyoto_moss_1796415374220.jpg',
+        imageUrl: kyotoMossImg,
         caption: 'Cedar veranda & morning moss shadow',
         location: 'Kyoto',
       },
       {
         id: 'm-22',
-        imageUrl: '/src/assets/images/moodboard_brutalist_stairs_1796415373666.jpg',
+        imageUrl: brutalistStairsImg,
         caption: 'Monochrome concrete stair lighting',
         location: 'Zurich',
       },
       {
         id: 'm-23',
-        imageUrl: '/src/assets/images/moodboard_ceramic_cup_1796415373792.jpg',
+        imageUrl: ceramicCupImg,
         caption: 'Brass pen & linen spine proportion',
         location: 'Atelier',
       },
@@ -131,7 +134,7 @@ export const INITIAL_SPREADS: NotebookSpread[] = [
     moodboardPins: [
       {
         id: 'm-31',
-        imageUrl: '/src/assets/images/moodboard_ceramic_cup_1796415373792.jpg',
+        imageUrl: ceramicCupImg,
         caption: 'Morning ritual anchor',
         location: 'Home',
       },
